@@ -1,4 +1,4 @@
-# WebEyeTrack Experiment
+# WebEyeTrack Experiment - THIS IS ONLY HERE BECAUSE OF A ROOT ERROR IN WEBEYETRACK SOURCE CODE!!!!!
 
 A browser-based eye-tracking experiment built with [WebEyeTrack](https://github.com/your-webeyetrack-repo) and Vite. Participants complete a series of cognitive tasks (navigation, form-filling, reading, calculation, and visual search) while gaze, mouse movements, and click events are recorded.
 
